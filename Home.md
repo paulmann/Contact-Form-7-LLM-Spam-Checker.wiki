@@ -1,23 +1,23 @@
 # Contact Form 7 Spam Checker
 
-**Contact Form 7 Spam Checker** — это профессиональное решение для защиты форм Contact Form 7, разработанное с учетом требований безопасности 2026 года. Плагин обеспечивает многоуровневую фильтрацию спама, управление IP-адресами и детальное логирование инцидентов.
+**Contact Form 7 Spam Checker** is a professional-grade security solution for Contact Form 7, engineered to meet 2026's rigorous web security standards. This plugin provides multi-layered spam filtration, advanced IP access control, and comprehensive event logging.
 
-## 🚀 Основные возможности
+## 🚀 Key Features
 
-- **Умная фильтрация:** Анализ заголовков, поведенческих факторов и содержимого полей.
-- **Управление доступом:** Гибкие черные и белые списки IP-адресов.
-- **Мониторинг:** Дашборд с графиками атак и статистикой в реальном времени.
-- **Логирование:** Полная история инцидентов в JSON-формате с ротацией логов.
-- **Производительность:** Оптимизированный код, не замедляющий загрузку сайта.
+- **Intelligent Filtration:** Real-time analysis of request headers, behavioral signals, and field payloads to preemptively block malicious submissions.
+- **Granular Access Control:** Sophisticated blacklisting and whitelisting mechanisms for IP addresses.
+- **Security Dashboard:** Intuitive data visualization of attack vectors and real-time defense statistics.
+- **Robust Logging:** Full-spectrum incident tracking in JSON format with automated log rotation and retention policies.
+- **Performance Optimized:** High-performance, low-latency architecture that ensures zero impact on front-end user experience.
 
-## 📚 Документация
+## 📚 Documentation
 
-- [📥 Установка и обновление](Installation-and-Update)
-- [🛠 Руководство администратора](For-Administrators)
-- [👤 Руководство пользователя](For-Users)
-- [👨‍💻 Для разработчиков](For-Developers)
-- [🛡 Концепция безопасности](Security-Concepts)
-- [❓ FAQ и решение проблем](FAQ-and-Troubleshooting)
+- [📥 Installation and Deployment](Installation-and-Update)
+- [🛠 Administrator Guide](For-Administrators)
+- [👤 User Reference](For-Users)
+- [👨‍💻 Developer Documentation](For-Developers)
+- [🛡 Security Architecture](Security-Concepts)
+- [❓ FAQ and Troubleshooting](FAQ-and-Troubleshooting)
 
 ---
-*Разработано: Mikhail Deynekin*
+*Developed by: Mikhail Deynekin*
