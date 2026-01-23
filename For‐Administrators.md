@@ -1,4 +1,67 @@
-# Administrator Guide
+# Administrator Guide# Administrator Guide
+
+This guide is designed for WordPress administrators responsible for configuring and managing the CF7 Spam Checker security infrastructure.
+
+## 📊 Dashboard Overview
+
+Navigate to **CF7 Security → Dashboard** to access the main control panel.
+
+### Key Metrics
+- **Total Attacks:** Cumulative count of all detected malicious attempts since plugin activation.
+- **Attacks (24h):** Real-time threat monitoring for the past 24 hours.
+- **Banned IPs:** Current number of blocked IP addresses.
+- **Protected Forms:** Count of CF7 forms actively monitored by the plugin.
+
+### Attack Statistics Visualization
+The dashboard provides a 7-day breakdown of attack types:
+- SQL Injection attempts
+- XSS (Cross-Site Scripting) vectors
+- CSRF token violations
+- Rate limit breaches
+- Bot detection triggers
+- File upload validation failures
+
+## 🛡 Security Configuration
+
+Navigate to **CF7 Security → Settings** to configure protection modules.
+
+### Language Validation
+- **Enable Validation:** Master switch for character set checking.
+- **Language Selection:** Choose from 20+ supported languages (English, Russian, Chinese, etc.).
+- **Extra Russian Validation:** Additional Cyrillic check for multilingual sites.
+
+### Protection Modules
+- **SQL Injection Protection:** Blocks database manipulation attempts.
+- **XSS Protection:** Prevents malicious script injection.
+- **CSRF Protection:** Validates WordPress nonces for all form actions.
+- **Bot Detection:** Filters submissions based on known bot user-agents and behavioral signals.
+- **File Upload Validation:** Enforces MIME type checks and size limits (10MB).
+
+### Rate Limiting Settings
+- **Max Requests per Minute:** Maximum allowed submissions from a single IP.
+- **Ban Threshold:** Number of violations before a temporary ban becomes permanent.
+- **Default Ban Duration:** Time (in hours) for initial IP blocking.
+
+## 🌐 IP Access Management
+
+Access **CF7 Security → IP Management** for comprehensive IP control.
+
+### Blacklist Operations
+- **Viewing Banned IPs:** Real-time list of blocked addresses with reason and expiry.
+- **Manual IP Banning:** Directly block suspicious IPs with custom reasons.
+- **Unbanning IPs:** Immediately restore access for specific addresses.
+
+### Whitelist Operations
+- **Trusted Networks:** Add office IPs or developer environments to bypass all security checks.
+- **Whitelist Management:** Maintain a list of permanently trusted sources.
+
+## 📈 Operational Best Practices
+
+- **Daily Monitoring:** Check the dashboard for spikes in attack activity.
+- **Weekly Maintenance:** Review the ban list for potential false positives.
+- **Monthly Tasks:** Archive security logs and clear expired entries to maintain performance.
+- **Incident Response:** Use logged attack payloads to identify and block coordinated campaigns.
+
 
 This guide is designed for WordPress administrators responsible for configuring and managing the CF7 Spam Checker security infrastructure.
 
