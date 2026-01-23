@@ -1,4 +1,61 @@
-# Installation and Deployment Guide
+# Installation and Deployment Guide# Installation and Deployment Guide
+
+## 🖥 System Requirements
+
+### Minimum Requirements:
+- **WordPress:** 5.0 or higher
+- **PHP:** 7.4 or higher (8.0+ recommended)
+- **Contact Form 7:** 5.0 or higher
+- **MySQL:** 5.6 or higher
+- **Server Memory:** 64MB available
+- **Disk Space:** 10MB + log storage
+- **Write Permissions:** `wp-content/cf7fc_logs/` directory
+
+### Recommended Configuration:
+- **PHP:** 8.1 or 8.2 with OPcache enabled
+- **Server Memory:** 128MB+ for high-traffic sites
+- **Web Server:** Nginx or Apache with mod_security
+
+## 📦 Installation Procedures
+
+### Method 1: WordPress Admin Dashboard (Recommended)
+1. Navigate to **Plugins → Add New**.
+2. Search for \"1st CF7 Form Checker\".
+3. Click **Install Now**, then **Activate**.
+
+### Method 2: Manual Installation via FTP/SFTP
+1. Download the plugin ZIP from the repository.
+2. Extract the archive.
+3. Upload the `contact-form-7-spam-checker` folder to `/wp-content/plugins/`.
+4. Activate via **Plugins → Installed Plugins**.
+
+### Method 3: Deployment via Git
+Connect to your server via SSH and execute:
+```bash
+cd wp-content/plugins/
+git clone https://github.com/paulmann/Contact-Form-7-Spam-Checker.git
+```
+
+## ⚙️ Initial Configuration
+
+Upon first activation, the plugin initializes with production-ready default settings:
+- **Language Validation:** Enabled (Russian default).
+- **SQL Injection & XSS Protection:** Enabled.
+- **CSRF Protection:** Enabled.
+- **Rate Limiting:** Enabled (20 requests/minute).
+- **Security Logging:** Enabled (30-day retention).
+
+## 🛡 Installation Best Practices
+
+- **Backups:** Create full backups (database + files) before activation.
+- **Permissions:** Ensure the `/wp-content/cf7fc_logs/` directory is writable by the web server (usually 755).
+- **Conflict Check:** Verify no other aggressive security plugins are blocking the same hooks.
+- **SSL/TLS:** Enforce HTTPS for all form submissions to ensure data integrity.
+
+## 🔄 Update Strategy
+
+The plugin supports standard WordPress update notifications. For Git-based deployments, perform a `git pull` to synchronize. After updates, always review the **Security Dashboard** to ensure all features remain active.
+
 
 ## System Requirements
 
